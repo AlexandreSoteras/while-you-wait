@@ -1,0 +1,17 @@
+{
+  "activities": [
+    {
+      "type": "quiz",
+      "deck": ".claude/decks/onboarding.md"
+    },
+    {
+      "type": "info",
+      "title": "Team conventions",
+      "body": "PRs need one approval. CI must be green before merge. Ask in #dev-help if stuck."
+    },
+    {
+      "type": "game",
+      "game": "snake"
+    }
+  ]
+}

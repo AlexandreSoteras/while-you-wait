@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>while-you-wait</title>
+<!-- Favicon: the logo hourglass, inlined so the daemon only ever serves this one file -->
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  :root { --bg:#0d1017; --panel:#141822; --border:#252b38; --text:#c8ccd4;
+    --blue:#87afff; --green:#87d787; --red:#ff8787; --yellow:#d7af5f; --gray:#8a8a8a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); min-height:100vh;
+    font-family:ui-monospace,Consolas,Menlo,monospace; font-size:14px; }
+  header { display:flex; gap:10px; align-items:baseline; padding:14px 20px; border-bottom:1px solid var(--border); }
+  header b { color:#fff; } header span { color:var(--gray); font-size:12px; }
+  #chips { display:flex; gap:14px; flex-wrap:wrap; padding:10px 20px; border-bottom:1px solid var(--border); }
+  .chip { cursor:pointer; color:var(--gray); }
+  .chip.sel { color:#fff; font-weight:bold; }
+  .chip.needs { color:var(--red); font-weight:bold; }
+  .chip .dot { margin-right:5px; }
+  #status { padding:8px 20px; font-weight:bold; }
+  #status.working { background:#3d3f78; color:#fff; }
+  #status.needs { background:#d70000; color:#fff; }
+  #status.idle { color:var(--gray); font-weight:normal; }
+  #tabs { padding:12px 20px 0; color:var(--gray); }
+  #tabs .on { color:var(--yellow); font-weight:bold; }
+  /* Box-drawing characters (game boards) need contiguous lines: tight
+     line-height, no wrapping — the host already wraps prose to 72 cols. */
+  pre#body { margin:0; padding:12px 20px 20px; line-height:1.2; white-space:pre; overflow-x:auto; min-height:300px; }
+  .bold{font-weight:bold;color:#fff} .dim{opacity:.55} .green{color:var(--green)}
+  .red{color:var(--red)} .yellow{color:var(--yellow)} .blue{color:var(--blue)} .gray{color:var(--gray)}
+  footer { padding:10px 20px; color:var(--gray); font-size:12px; border-top:1px solid var(--border); }
+  #err { padding:30px 20px; color:var(--red); display:none; }
+</style>
+</head>
+<body>
+<header><b>while-you-wait</b><span id="tagline">· your agent is working — make the wait worth it · web client</span><span id="langSw" title="Switch language" style="margin-left:auto;cursor:pointer;color:var(--gray)"></span></header>
+<div id="err">Missing token — open this page via <b>wyw web</b> (the token travels in the URL fragment).</div>
+<div id="chips"></div>
+<div id="status"></div>
+<div id="tabs"></div>
+<pre id="body"></pre>
+<footer id="foot">Tab: switch session · + / - : switch activity · keys go to the activity</footer>
+<script>
+const TOKEN = location.hash.slice(1);
+if (!TOKEN) { document.getElementById("err").style.display = "block"; }
+const $ = (id) => document.getElementById(id);
+const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+
+// Chrome strings for the page itself. Activity frames arrive pre-rendered
+// by the host, already in the daemon's language (served in /api/state).
+const I18N = {
+  en: {
+    tagline: "· your agent is working — make the wait worth it · web client",
+    err: "Missing token — open this page via <b>wyw web</b> (the token travels in the URL fragment).",
+    no_sessions: "No Claude Code session detected — send a prompt.",
+    working: (tool, n) => `CLAUDE IS WORKING — ${tool} · ${n} tool calls`,
+    needs: (reason) => `⚠ CLAUDE NEEDS YOU — ${reason}`,
+    idle: "Claude is idle — back to you.",
+    thinking: "thinking",
+    foot: "Tab: switch session · + / - : switch activity · R: reload activities",
+    foot_typing: "Typing goes to the activity · Tab: switch session · + / - : switch activity",
+    switch_to: "FR",
+  },
+  fr: {
+    tagline: "· ton agent travaille — rentabilise l'attente · client web",
+    err: "Jeton manquant — ouvre cette page via <b>wyw web</b> (le jeton voyage dans le fragment d'URL).",
+    no_sessions: "Aucune session Claude Code détectée — envoie un prompt.",
+    working: (tool, n) => `CLAUDE TRAVAILLE — ${tool} · ${n} appels d'outils`,
+    needs: (reason) => `⚠ CLAUDE T'ATTEND — ${reason}`,
+    idle: "Claude a fini — à toi de jouer.",
+    thinking: "réfléchit",
+    foot: "Tab : changer de session · + / - : changer d'activité · R : recharger",
+    foot_typing: "La frappe va à l'activité · Tab : changer de session · + / - : changer d'activité",
+    switch_to: "EN",
+  },
+};
+let LANG = "en";
+const T = () => I18N[LANG];
+
+let langClickAt = 0; // an in-flight poll (old daemon lang) must not revert a fresh click
+$("langSw").addEventListener("click", async () => {
+  const next = LANG === "fr" ? "en" : "fr";
+  langClickAt = Date.now();
+  try {
+    await fetch("/api/lang", {
+      method: "POST",
+      headers: { "x-wyw-token": TOKEN, "content-type": "application/json" },
+      body: JSON.stringify({ lang: next }),
+    });
+  } catch {}
+  LANG = next; // frames follow via the daemon broadcast; chrome follows now
+  renderChrome();
+  renderFrame();
+});
+
+async function poll() {
+  try {
+    const r = await fetch("/api/state", { headers: { "x-wyw-token": TOKEN } });
+    const data = await r.json();
+    st.sessions = data.sessions ?? [];
+    if (data.lang && data.lang !== LANG && Date.now() - langClickAt > 2000) { LANG = data.lang; renderFrame(); }
+  } catch { st.sessions = []; }
+  autoSelect();
+  renderChrome();
+  setTimeout(poll, 1000);
+}
+
+const st = { sessions: [], selectedId: null, autoFollow: true, frame: null, es: null };
+const PRIORITY = { needs_you: 0, working: 1, idle: 2 };
+
+function autoSelect() {
+  const cur = st.sessions.find((s) => s.id === st.selectedId);
+  const best = [...st.sessions].sort((a, b) => (PRIORITY[a.state] ?? 3) - (PRIORITY[b.state] ?? 3) || b.updatedAt - a.updatedAt)[0];
+  if (!cur) return select(best?.id ?? null);
+  if (st.autoFollow && best && (PRIORITY[best.state] ?? 3) < (PRIORITY[cur.state] ?? 3)) select(best.id);
+}
+
+function select(id) {
+  if (id === st.selectedId && st.es) return;
+  st.selectedId = id;
+  st.frame = null;
+  st.es?.close();
+  st.es = null;
+  if (!id) return;
+  const es = new EventSource(`/api/activity/stream?session=${encodeURIComponent(id)}&token=${encodeURIComponent(TOKEN)}`);
+  es.onmessage = (e) => { try { st.frame = JSON.parse(e.data); renderFrame(); } catch {} };
+  st.es = es;
+}
+
+// Labels (with #N dedup for same-name sessions) are computed by the daemon
+// and served in /api/state — same values the TUI shows.
+function label(s) {
+  const t = s.label ?? (s.title ?? "").trim() ?? "";
+  return t || String(s.cwd ?? "?").split(/[\\/]/).filter(Boolean).pop();
+}
+
+function renderChrome() {
+  // Build chips with DOM APIs, not an HTML string: session ids and titles
+  // are attacker-influenced data and must never be parsed as markup.
+  const chips = $("chips");
+  chips.textContent = "";
+  for (const s of st.sessions) {
+    const chip = document.createElement("span");
+    chip.className = "chip" + (s.id === st.selectedId ? " sel" : "") + (s.state === "needs_you" ? " needs" : "");
+    const dot = document.createElement("span");
+    dot.className = "dot";
+    dot.textContent = s.state === "working" ? "🔵" : s.state === "needs_you" ? "🔴" : "⚪";
+    chip.append(dot, label(s) + (s.state === "needs_you" ? "!" : ""));
+    chip.addEventListener("click", () => { select(s.id); st.autoFollow = false; renderChrome(); });
+    chips.append(chip);
+  }
+  if (!st.sessions.length) {
+    const none = document.createElement("span");
+    none.className = "chip";
+    none.textContent = T().no_sessions;
+    chips.append(none);
+  }
+
+  $("tagline").textContent = T().tagline;
+  // Static dictionary string of our own — innerHTML keeps the <b>wyw web</b>.
+  $("err").innerHTML = T().err;
+  $("langSw").textContent = T().switch_to;
+
+  const s = st.sessions.find((x) => x.id === st.selectedId);
+  const el = $("status");
+  if (!s) { el.className = "idle"; el.textContent = ""; return; }
+  if (s.state === "working") { el.className = "working"; el.textContent = T().working(s.lastTool ?? T().thinking, s.toolCount ?? 0); }
+  else if (s.state === "needs_you") { el.className = "needs"; el.textContent = T().needs(s.reason ?? ""); document.title = "⚠ while-you-wait"; return; }
+  else { el.className = "idle"; el.textContent = T().idle; }
+  document.title = "while-you-wait";
+}
+
+function renderFrame() {
+  const f = st.frame;
+  if (!f) { $("tabs").textContent = ""; $("body").textContent = ""; return; }
+  $("tabs").innerHTML = (f.tabs ?? []).map((t) => `<span class="${t.active ? "on" : ""}">${t.active ? "[" + esc(t.t) + "]" : " " + esc(t.t) + " "}</span>`).join(" ");
+  const seg = (l) => typeof l === "string" ? esc(l) : `<span class="${esc(l.style ?? "")}">${esc(l.t ?? "")}</span>`;
+  $("body").innerHTML = (f.lines ?? []).map((l) => Array.isArray(l) ? l.map(seg).join("") : seg(l)).join("\n");
+  $("foot").textContent = f.typing ? T().foot_typing : T().foot;
+}
+
+function sendKey(key) {
+  if (!st.selectedId) return;
+  fetch("/api/activity/key", {
+    method: "POST",
+    headers: { "x-wyw-token": TOKEN, "content-type": "application/json" },
+    body: JSON.stringify({ session: st.selectedId, key }),
+  }).catch(() => {});
+}
+
+const KEYMAP = { ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right", " ": "space", Enter: "enter", Backspace: "backspace" };
+document.addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "Tab") {
+    e.preventDefault();
+    const ids = st.sessions.map((s) => s.id);
+    if (ids.length) { select(ids[(ids.indexOf(st.selectedId) + 1) % ids.length]); st.autoFollow = false; renderChrome(); }
+    return;
+  }
+  const key = KEYMAP[e.key] ?? (e.key.length === 1 ? e.key : null);
+  if (!key) return;
+  e.preventDefault();
+  sendKey(key);
+});
+
+poll();
+</script>
+</body>
+</html>

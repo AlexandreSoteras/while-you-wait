@@ -1,0 +1,13 @@
+{
+  "name": "while-you-wait",
+  "owner": {
+    "name": "Alexandre Soteras"
+  },
+  "plugins": [
+    {
+      "name": "while-you-wait",
+      "source": "./",
+      "description": "Customizable activities for the moments your coding agent is thinking: live review of Claude's edits, repo chat, quizzes, games and custom interactive activities in a terminal companion. Config is committed with your repo so teams share it."
+    }
+  ]
+}

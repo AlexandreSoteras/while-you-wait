@@ -1,0 +1,49 @@
+{
+  "name": "while-you-wait",
+  "version": "0.1.0",
+  "description": "Turn your AI agent's thinking time into your time: live review of Claude's edits, repo chat, quizzes, games and custom interactive activities — in a terminal split or your browser. Claude Code plugin, team-shareable config committed with your repo.",
+  "type": "module",
+  "bin": {
+    "wyw": "bin/wyw.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "web",
+    "hooks",
+    ".claude-plugin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/wyw.mjs start",
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "tui",
+    "terminal",
+    "ai-agent",
+    "developer-tools",
+    "productivity",
+    "hooks",
+    "flashcards",
+    "wait-time"
+  ],
+  "author": "Alexandre Soteras <soteras.alex@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlexandreSoteras/while-you-wait.git"
+  },
+  "homepage": "https://github.com/AlexandreSoteras/while-you-wait#readme",
+  "bugs": {
+    "url": "https://github.com/AlexandreSoteras/while-you-wait/issues"
+  }
+}

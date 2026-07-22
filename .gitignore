@@ -1,0 +1,9 @@
+node_modules/
+.idea/
+*.log
+.DS_Store
+.claude/settings.local.json
+.claude/wyw-review.md
+.demo-frames/
+tools/fakehome/
+frames.raw

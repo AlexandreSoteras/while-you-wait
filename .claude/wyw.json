@@ -1,0 +1,44 @@
+{
+  "activities": [
+    {
+      "type": "quiz",
+      "deck": ".claude/decks/onboarding.md"
+    },
+    {
+      "type": "info",
+      "title": "Team conventions",
+      "pages": [
+        "— Conventions —\nPRs need one approval.\nCI must be green before merge.\nCommits: small, one topic each, imperative mood.\nAsk in #dev-help if stuck.",
+        "— Infra —\nAPI: AWS eu-west-3 (prod) · eu-west-1 (staging).\nSecrets live in Vault — never in the repo or committed .env files.\nDB migrations run automatically on deploy.\nDashboards: grafana.internal · Logs: kibana.internal.",
+        "— Deploy runbook —\n1. Merge to main -> staging deploys automatically.\n2. Smoke-check staging (login + one critical flow).\n3. Tag a release -> prod deploy needs one approval in CI.\n4. Rollback: re-run the previous release tag pipeline.\nProd deploys: never on Friday afternoon."
+      ]
+    },
+    {
+      "type": "game",
+      "game": "snake"
+    },
+    {
+      "type": "custom",
+      "mode": "session",
+      "title": "Typing trainer",
+      "command": "node examples/custom-activities/typing-trainer.mjs"
+    },
+    {
+      "type": "custom",
+      "mode": "session",
+      "title": "Live review",
+      "command": "node examples/custom-activities/diff-review.mjs"
+    },
+    {
+      "type": "custom",
+      "mode": "session",
+      "title": "Repo chat",
+      "command": "node examples/custom-activities/repo-chat.mjs"
+    },
+    {
+      "type": "custom",
+      "title": "Quiz from diff",
+      "command": "node examples/custom-activities/quiz-from-diff.mjs"
+    }
+  ]
+}

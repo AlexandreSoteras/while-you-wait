@@ -1,0 +1,18 @@
+{
+  "name": "while-you-wait",
+  "description": "Turn your agent's thinking time into your time: live review of Claude's edits, repo chat, quizzes, and custom interactive activities in a terminal companion. Team-shareable config, committed with your repo.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alexandre Soteras"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/AlexandreSoteras/while-you-wait",
+  "homepage": "https://github.com/AlexandreSoteras/while-you-wait",
+  "keywords": [
+    "productivity",
+    "wait-time",
+    "flashcards",
+    "dashboard",
+    "team"
+  ]
+}
